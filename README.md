@@ -1,9 +1,10 @@
 # yellow-EnumerateTheme
-»system/themes/theme.css« is not longer necessary.
+The CSS file (`system/themes/theme.css`) is no longer needed to detect whether the theme is installed.
 
 ## Why?
 This extension is only useful, if you want to integrate your own CSS file, thereby making `system/themes/theme.css` redundant.
-Please have a look to this discussion:
+
+Please have a look to this discussion:  
 https://github.com/datenstrom/community/discussions/1060#discussioncomment-15736839
 
 ## How to install an extension
